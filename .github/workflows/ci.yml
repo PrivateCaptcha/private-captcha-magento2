@@ -24,7 +24,7 @@ env:
 jobs:
   preflight:
     name: Preflight
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
 
     steps:
@@ -86,7 +86,7 @@ jobs:
   php-quality:
     name: PHP quality and unit tests
     needs: preflight
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 30
     env:
       MAGENTO_ROOT: /tmp/mage-os
